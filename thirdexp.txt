@@ -1,0 +1,5 @@
+Name: M.Teja sree
+Email:mandaraputejasree@gmail.com
+Password:********
+Year:Final
+Course:BCA
